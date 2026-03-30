@@ -1,2 +1,2 @@
 # SOME
-This for the badge purpose
+This for the badge purpose.
